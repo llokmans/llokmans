@@ -79,36 +79,11 @@ Python on the backend, JavaScript / TypeScript with React and Node.js on the web
 
 ---
 
-## 📊 GitHub stats
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=llokmans&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&cache_seconds=21600)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=llokmans&hide_border=true&theme=tokyonight)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=llokmans&layout=compact&langs_count=8&hide=scss&size_weight=0.5&count_weight=0.5&hide_border=true&theme=tokyonight&cache_seconds=21600)
 
 </div>
 
 ---
-
-## ⚙️ How I learn
-
-```python
-def how_i_learn():
-    rules = [
-        "Build muscle memory before moving on",
-        "Understand the code and create my own logic",
-        "Understand it or redo it",
-        "Ship something real, then break it",
-    ]
-    return rules
-```
-
----
-
-<div align="center">
 
 📫 &nbsp; llokmansallai9@gmail.com &nbsp;·&nbsp; Tetovo, North Macedonia
 
