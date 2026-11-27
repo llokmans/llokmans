@@ -19,8 +19,6 @@ Python on the backend, JavaScript / TypeScript with React and Node.js on the web
 - 💼 Software Engineer at a startup, working across backend and frontend
 - ⚛️ Lately building web features in **React + Tailwind** and **Node.js / JavaScript**, with tests for the logic
 - 🐍 Backend and data with **Python**: REST APIs, pandas, data pipelines, SQL
-- 🔀 Team Git flow every day: issues → feature branches → pull requests into `develop` → squash merge
-- 🛡️ Cybersecurity enthusiast, practising the offensive side in a Kali Linux lab
 - ⌨️ My rule: understand every line before I ship it
 
 ---
